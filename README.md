@@ -1,104 +1,35 @@
 <img src="images/AppIcon.png" width="200" alt="App icon" align="left"/>
 
 <div>
-    <h2>Codelime - Snippet Dev Tools</h2>
-    <p>Codelime is a powerful code snippet manager with many dev tools for iOS development.</p>
+    <h2>Codelime</h2>
+    <p>Code snippets for Mac, with Quick Insert from any app.</p>
+    <a href="https://github.com/IndieGoodies/Codelime/releases/latest/download/Codelime.dmg"><b>Download for Mac</b></a> (macOS 26 or later)
+    <br/><br/>
     <a href="https://apps.apple.com/app/id1622145140">
-        <img src="images/downloadAppStore.svg" alt="Download for macOS"/>
+        <img src="images/downloadMacAppStore.svg" alt="Download on the Mac App Store"/>
     </a>
     <a href="https://apps.apple.com/app/id1622145140">
-        <img src="images/downloadMacAppStore.svg" alt="Download for macOS"/>
+        <img src="images/downloadAppStore.svg" alt="Download on the App Store"/>
     </a>
 </div>
 
-<br/><br/>
+<br clear="left"/><br/>
 
-<div align="center">
-    <!-- platform -->
-    <a href="https://onmyway133.com/codelime/">
-        <img src="https://img.shields.io/badge/platform-iOS-lightgrey.svg?style=flat" alt="platform"/>
-    </a>
-    <a href="https://onmyway133.com/codelime/">
-        <img src="https://img.shields.io/badge/platform-macOS-lightgrey.svg?style=flat" alt="platform"/>
-    </a>
-    <!-- social -->
-    <a href="https://twitter.com/CodelimeHQ/">
-        <img src="https://img.shields.io/twitter/follow/CodelimeHQ?style=social" alt="twitter"/>
-    </a>
-</div>
+<img src="images/hero.png" alt="Codelime main window"/><br/>
 
-<br />
+## Features
 
-<img src="images/hero.png" alt="Screenshot"/><br/>
+- Syntax highlighting for 170 languages, with 40 editor themes
+- Several tabs in one snippet, for code that belongs together
+- Folders and tags, with search across titles and code
+- Quick Insert: press a shortcut in any app, find a snippet, fill in its placeholders and copy it
+- Markdown preview and backups you can restore
+- Try everything free for 14 days, then keep up to 10 snippets, 3 folders and 3 tags for free
 
-<h1>Features</h1>
+## Buy a license
 
-- ✅ Native: Written in native AppKit and Swift to embrace the Mac experience. No Catalyst
-- ✅ Universal: Universal purchase. Support Mac, iPhone and iPad apps. Sync with iCloud across all your devices
-- ✅ Powerful code editor: Code editor with advanced editing settings
-- ✅ No tracking: No analysis and data collecting. Your data remain locally and safe on your devices.
-- ✅ Development tools: Boost your everyday development task
+The download build is unlocked with a license from [Gumroad](https://indiegoodies.gumroad.com/l/codelime). After buying, open Codelime, choose Enter License Key and paste the key from your receipt.
 
-<br />
+## Feedback
 
-<h1>Code snippet</h1>
-
-<img src="images/mac1.png" alt="Screenshot"/><br/>
-
-<br />
-
-- Battle tested editor: Customize themes and languages
-- Status menu bar: Create and save snippet conveniently from menu bar
-- Folders and tags: Organize into folders and tags
-- Quick search: Search snippets by name and content
-
-<br />
-
-<h1>Nifty iOS devevelopment toolset</h1>
-
-<img src="images/mac2.png" alt="Screenshot"/><br/>
-
-<br />
-
-- Base64: Encode and decode Base64
-- Hash: Apply hash functions MD5, SHA1, SHA256, SHA384, SHA512
-- URL: Encode and decode URL
-- Text Case: Convert text cases upper, lower, snake, camel, title, constant, cobol, kebab, strikethrough, reverse
-- Generate model: Generate model from JSON data
-- JSON: Beautify and minify JSON
-- Number Base: Convert number bases binary, octa, decimal, hexadecimal
-- IP Lookup: Public IP Geolocation
-- Format Text: Format text with programmable transformations
-- Regex: Regular expression
-- QR Code: Generate QR Code
-- Date Time: Convert Unix timestamp
-- Calculator: Perform Math expression
-- Color Picker: Inspect color model and compare constrast ratio
-- Text Styles: iOS and macOS text styles references
-- JWT: Decode JSON Web Token
-- Fonts: iOS Fonts reference
-- Asset Catalog: Generate AppIcon.appiconset
-- Screenshot: Make pretty code screenshot
-- XML: Beautify and minify XML
-
-<br />
-
-<h1>Convenient iPhone app</h1>
-Still powerful but crafted exclusively for mobile experience
-
-<br />
-
-<img src="images/iPhone.png" alt="Screenshot"/>
-
-<br />
-
-<img src="images/iPad.png" alt="Screenshot"/><br/>
-
-<br />
-
-<h1>Support</h1>
-
-- Have a problem? Please open a GitHub issue
-- Visit homepage https://indiegoodies.com/codelime/ for more information
-
-Codelime is done by a 2 persons indie development team and your support helps keep the project going. Thanks for checking out and have a nice day 😇
+[Report an issue or request a feature](https://github.com/IndieGoodies/Codelime/issues). More at [indiegoodies.com/codelime](https://indiegoodies.com/codelime).
